@@ -1,4 +1,3 @@
-### Hi there 👋
+IT manager in the Pittsburgh area and owner of [Wilpower Site](https://wilpower.site), a small web design studio.
 
-- 🚀 I’m currently learning [Astro](https://astro.build/)
-- ⚡ I’m currently working on starting a web development agency
+- Building fast, privacy-friendly small-business sites with Astro and Netlify
